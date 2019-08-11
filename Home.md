@@ -4,6 +4,6 @@ Welcome to the smart-swimmingpool wiki!
 My Smart Home Blog: https://medium.com/diy-my-smart-home 
 
 
-# Other Smart Swimmingpool Projects
+# Other Swimming Pool Projects
 
 See in [Wiki](https://github.com/stritti/smart-swimming-pool/wiki/Resources).
