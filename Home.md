@@ -1,6 +1,7 @@
 ## Welcome to the Smart Swimming Pool Wiki!
 
 ## Articles about the project
+
 - [Blog post on Medium: Project Smart Swimming Pool](https://medium.com/@stritti/project-smart-swimmingpool-4c40eb6741f6)
 
 There is also a German blog series for this project on [AZ-Delivery Blog](https://www.az-delivery.de/):
@@ -14,6 +15,7 @@ There is also a German blog series for this project on [AZ-Delivery Blog](https:
 ## Other Swimming Pool Projects
 
 See in [Ressources](https://github.com/smart-swimmingpool/smart-swimmingpool/wiki/Ressources).
+
 ---
 My Smart Home Blog: https://medium.com/diy-my-smart-home 
 
