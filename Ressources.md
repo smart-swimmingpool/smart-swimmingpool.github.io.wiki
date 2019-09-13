@@ -10,5 +10,6 @@
 * [Solar heating swimming pool controller.](https://github.com/mgf909/PoolController_mqtt)
 * [Swimming pool Automate](https://github.com/lionelmichaud/SwimminpoolAutomate32)
 * [Poolsteuerung mit FHEM](https://baublog.ozerov.de/poolsteuerung-mit-fhem/) 🇩🇪
+* [raspipool](https://github.com/segalion/raspipool)
 
 > Feel free to add your own project!
